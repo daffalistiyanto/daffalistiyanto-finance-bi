@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #0D0C0F;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom glowing obsidian scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0C0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(196, 167, 231, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 139, 250, 0.45);
+}
+
+/* Reference-accurate radial glows & surfaces */
+.card-surface {
+  background: #151318;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.card-surface:hover {
+  border-color: rgba(196, 167, 231, 0.16);
+}
+
+.hero-glow-card {
+  position: relative;
+  background:
+    radial-gradient(120% 90% at 88% 92%, rgba(168, 139, 250, 0.22) 0%, rgba(158, 127, 185, 0.08) 42%, rgba(21, 19, 24, 0) 72%),
+    #151318;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-insight-glow-card {
+  position: relative;
+  background:
+    radial-gradient(95% 85% at 50% 100%, rgba(196, 167, 231, 0.34) 0%, rgba(168, 139, 250, 0.14) 45%, rgba(21, 19, 24, 0) 78%),
+    #151318;
+  border: 1px solid rgba(196, 167, 231, 0.16);
+}
+
+.sidebar-active-pill {
+  position: relative;
+  background: linear-gradient(90deg, rgba(196, 167, 231, 0.38) 0%, rgba(168, 139, 250, 0.16) 55%, rgba(21, 19, 24, 0.04) 100%);
+  box-shadow: inset 3px 0 0 0 #E9DDFA, 0 4px 20px -4px rgba(168, 139, 250, 0.25);
+  border: 1px solid rgba(196, 167, 231, 0.22);
+}
+
+.pill-active {
+  background: linear-gradient(180deg, rgba(196, 167, 231, 0.42) 0%, rgba(168, 139, 250, 0.24) 100%);
+  border: 1px solid rgba(226, 209, 249, 0.35);
+  color: #FFFFFF;
+  box-shadow: 0 0 18px -4px rgba(168, 139, 250, 0.4);
+}
+
+.pill-inactive {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #9CA3AF;
+}
+
+.pill-inactive:hover {
+  background: #1E1B24;
+  color: #E5E7EB;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.mini-stat-card {
+  background:
+    radial-gradient(80% 80% at 90% 95%, rgba(168, 139, 250, 0.09) 0%, rgba(21, 19, 24, 0) 70%),
+    #110F14;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.mini-stat-card:hover {
+  background:
+    radial-gradient(80% 80% at 90% 95%, rgba(168, 139, 250, 0.16) 0%, rgba(30, 27, 36, 0) 70%),
+    #18151D;
+  border-color: rgba(196, 167, 231, 0.2);
+}
+
+@media print {
+  body {
+    background: #0D0C0F !important;
+    color: #FFFFFF !important;
+  }
+}
